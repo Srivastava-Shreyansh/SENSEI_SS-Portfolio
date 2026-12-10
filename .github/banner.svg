@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Shreyansh Srivastava — Portfolio">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <style>
+      .fade-in {
+        animation: fadeIn 0.8s ease-out both;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="#0b0b0e"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <g class="fade-in">
+    <text x="600" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="4" fill="#c46a28">
+      PORTFOLIO
+    </text>
+    <text x="600" y="144" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-1" fill="#f4f4f6">
+      SHREYANSH SRIVASTAVA
+    </text>
+    <text x="600" y="182" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#a1a1aa">
+      Front-End Developer · React.js, JavaScript, Tailwind CSS &amp; GSAP
+    </text>
+    <rect x="550" y="206" width="100" height="2.5" rx="1.25" fill="#c46a28"/>
+  </g>
+</svg>
