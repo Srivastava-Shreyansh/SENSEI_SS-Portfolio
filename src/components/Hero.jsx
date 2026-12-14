@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowDown } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import StatsMarquee from './StatsMarquee';
 
@@ -205,19 +204,8 @@ export default function Hero({ ready = true }) {
         />
       </div>
 
-      {/* Scroll cue + Kinetic Marquee inside first-fold */}
+      {/* Kinetic Marquee inside first-fold */}
       <div className="relative z-30 w-full">
-        <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pb-4 flex items-center justify-end">
-          <a
-            href="#about"
-            data-cursor="SCROLL"
-            aria-label="Scroll to About section"
-            className="h-10 w-10 shrink-0 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-pill)] backdrop-blur-md flex items-center justify-center text-[var(--text-primary)] hover:border-[var(--border-hover)] transition-all duration-300"
-          >
-            <ArrowDown className="w-4 h-4 motion-safe:animate-bounce" />
-          </a>
-        </div>
-
         <StatsMarquee />
       </div>
     </section>
