@@ -50,15 +50,15 @@ My personal portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, an
 <summary>View achievements and credentials</summary>
 <br />
 
-- **2nd Runner-Up — SANKALP Ideathon 2026** (NIT Delhi) — [Post](https://www.linkedin.com/posts/srivastava-shreyansh72_sankalp-drabrapjabrabdulabrkalamabrtechnicalabruniversity-ugcPost-7515466156804100097-bNRE/)
-- **Grand Finale Shortlisted — India Runs on Voice** (Scaler × Wispr Flow, 2026) — [Repo](https://github.com/Srivastava-Shreyansh/BolKhata-Scalar-WhisperFlow)
-- **Finalist — TechFest 5.0** (NPGC) — [Post](https://www.linkedin.com/posts/srivastava-shreyansh72_dept-strivers-ugcPost-7428701099831984128-S-0d/)
-- **Ranked #169 — AI Vibeathon** (Hack2Skills × Echo Engineer's, out of 2,500+ participants)
-- **Team Rank 5 — Kalam Pragati Innovation Programme** (ERA Foundation India, 2025) — [Post](https://www.linkedin.com/posts/srivastava-shreyansh72_hon-professor-hon-ugcPost-7393269989157515264-WWyP/)
-- **Shortlisted — Smart India Hackathon (SIH)** (Internal Round 2026) — [Prototype](https://farmsetu-five.vercel.app/)
+- **2nd Runner-Up — SANKALP Ideathon 2026** (NIT Delhi) — [Post](https://lnkd.in/p/gx2mFHKT)
+- **Grand Finale Shortlisted — India Runs on Voice** (Scaler × Wispr Flow, 2026) — [Shortlist](./public/certificates/bolkhata-finale-shortlist.jpg)
+- **Finalist — TechFest 5.0** (NPGC) — [Post](https://lnkd.in/p/gWQ683Z3)
+- **Ranked #169 — AI Vibeathon** (Hack2Skills × Echo Engineer's, out of 2,500+ participants) — [Shortlist](./public/certificates/ai-vibeathon-shortlist.jpg)
+- **Finalist — Kalam Pragati Innovation Programme** (ERA Foundation India, 2025) — [Post](https://lnkd.in/p/g4jitrUs)
+- **Shortlisted — SIH'26 Internal Round** (Smart India Hackathon 2026) — [Prototype](https://farmsetu-five.vercel.app/)
 - **Cyber Security: Security of AI** (Macquarie University · Coursera, Nov 2025) — [Verify](https://coursera.org/verify/BBNST83RZ188)
 - **Kalam Pragati — Innovation & Design Thinking** (ERA Foundation × AKTU Lucknow, Nov 2025) — [Certificate](./public/certificates/kalam-pragati-certificate.jpg)
-- **ChatGPT Prompt Engineering for Developers** (DeepLearning.AI · OpenAI) — [Progress](./public/certificates/deeplearning-prompt-engineering.png)
+- **ChatGPT Prompt Engineering for Developers** (DeepLearning.AI · OpenAI) — [Course](https://www.deeplearning.ai/courses/chatgpt-prompt-eng)
 
 </details>
 

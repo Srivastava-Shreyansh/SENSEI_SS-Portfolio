@@ -4,12 +4,14 @@ import gsap from 'gsap';
 export default function CustomCursor() {
   const dotRef = useRef(null);
   const ringRef = useRef(null);
+  const visibleRef = useRef(false);
   const [label, setLabel] = useState('');
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const isFinePointer = window.matchMedia('(pointer: fine)').matches;
-    if (!isFinePointer) return;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isFinePointer || prefersReducedMotion) return;
 
     document.body.classList.add('custom-cursor-active');
 
@@ -22,7 +24,11 @@ export default function CustomCursor() {
     const yToRing = gsap.quickTo(ring, 'y', { duration: 0.35, ease: 'power3.out' });
 
     const onMove = (e) => {
-      if (!isVisible) setIsVisible(true);
+      if (document.hidden) return;
+      if (!visibleRef.current) {
+        visibleRef.current = true;
+        setIsVisible(true);
+      }
       xToDot(e.clientX);
       yToDot(e.clientY);
       xToRing(e.clientX);
@@ -45,9 +51,12 @@ export default function CustomCursor() {
       });
     };
 
-    const onLeave = () => setIsVisible(false);
+    const onLeave = () => {
+      visibleRef.current = false;
+      setIsVisible(false);
+    };
 
-    window.addEventListener('mousemove', onMove);
+    window.addEventListener('mousemove', onMove, { passive: true });
     document.addEventListener('mouseover', onOver);
     document.addEventListener('mouseleave', onLeave);
 
@@ -56,11 +65,13 @@ export default function CustomCursor() {
       window.removeEventListener('mousemove', onMove);
       document.removeEventListener('mouseover', onOver);
       document.removeEventListener('mouseleave', onLeave);
+      gsap.killTweensOf([dot, ring]);
     };
-  }, [isVisible]);
+  }, []);
 
   return (
     <div
+      aria-hidden="true"
       className={`pointer-events-none fixed inset-0 z-[9999] hidden md:block transition-opacity duration-300 ${
         isVisible ? 'opacity-100' : 'opacity-0'
       }`}

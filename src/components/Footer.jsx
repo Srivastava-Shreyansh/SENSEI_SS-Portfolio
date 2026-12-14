@@ -1,22 +1,35 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUp, ArrowUpRight, Check, Copy, Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 export default function Footer() {
   const [copied, setCopied] = useState(false);
+  const copyTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
 
   const handleCopyEmail = async () => {
     try {
       await navigator.clipboard.writeText(PROFILE.email);
       setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+      copyTimerRef.current = window.setTimeout(() => setCopied(false), 2200);
     } catch {
       window.location.href = `mailto:${PROFILE.email}`;
     }
   };
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   };
 
   return (
@@ -39,7 +52,7 @@ export default function Footer() {
       <div className="relative z-10 max-w-7xl mx-auto">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-14 border-b border-[var(--border-subtle)]">
           <div className="space-y-4 max-w-2xl">
-            <p className="inline-flex items-center font-mono text-xs uppercase tracking-[0.22em] text-[#C46A28]">
+            <p className="inline-flex items-center font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
               {PROFILE.status}
             </p>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[var(--text-primary)] leading-[1.04]">
@@ -56,7 +69,8 @@ export default function Footer() {
               type="button"
               onClick={handleCopyEmail}
               data-cursor="COPY"
-              className="inline-flex items-center gap-2.5 rounded-full px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide transition-all duration-300 hover:scale-105 break-all"
+              aria-live="polite"
+              className="inline-flex items-center gap-2.5 rounded-full px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide transition-all duration-300 hover:scale-105"
               style={{ backgroundColor: 'var(--cta-bg)', color: 'var(--cta-text)' }}
             >
               {copied ? (
@@ -92,7 +106,7 @@ export default function Footer() {
             <a
               href={PROFILE.github}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
             >
               <Github className="w-4 h-4" />
@@ -102,7 +116,7 @@ export default function Footer() {
             <a
               href={PROFILE.linkedin}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
             >
               <Linkedin className="w-4 h-4" />

@@ -16,7 +16,7 @@ export default function SkillsAndAbout() {
         {/* Left: Summary & Education */}
         <div className="lg:col-span-5 space-y-6">
           <div className="space-y-2">
-            <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C46A28]">
+            <p className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
               About &amp; Education
             </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--text-primary)]">
@@ -30,7 +30,7 @@ export default function SkillsAndAbout() {
 
           <div className="glass-card rounded-3xl p-6 space-y-4">
             <div className="flex items-center justify-between gap-3">
-              <span className="font-mono text-xs uppercase tracking-wider text-[#C46A28]">
+              <span className="font-mono text-xs uppercase tracking-wider text-[var(--accent-text)]">
                 Education
               </span>
               <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-pill)] px-3 py-1 font-mono text-[11px] text-[var(--text-secondary)]">

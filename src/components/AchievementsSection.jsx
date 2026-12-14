@@ -8,7 +8,7 @@ export default function AchievementsSection() {
       className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-[var(--border-subtle)] scroll-mt-20"
     >
       <div className="space-y-2 mb-10 sm:mb-12">
-        <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C46A28]">
+        <p className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
           Recognition &amp; Credentials
         </p>
         <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[var(--text-primary)]">
@@ -23,7 +23,7 @@ export default function AchievementsSection() {
             key={item.title}
             href={item.link}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             data-cursor="VIEW"
             className="group glass-card rounded-3xl p-6 flex flex-col justify-between gap-4 hover:-translate-y-1 transition-all duration-300"
           >
@@ -34,7 +34,7 @@ export default function AchievementsSection() {
             </div>
 
             <div>
-              <h3 className="text-base sm:text-lg font-bold text-[var(--text-primary)] leading-snug group-hover:text-[#C46A28] transition-colors">
+              <h3 className="text-base sm:text-lg font-bold text-[var(--text-primary)] leading-snug group-hover:text-[var(--accent-text)] transition-colors">
                 {item.title}
               </h3>
               <p className="mt-1.5 text-xs sm:text-sm text-[var(--text-secondary)]">{item.org}</p>
@@ -50,24 +50,24 @@ export default function AchievementsSection() {
 
       {/* Hyperlinked Certifications Strip */}
       <div className="glass-card rounded-3xl p-6 sm:p-8">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--text-secondary)] mb-5">
+        <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--text-secondary)] mb-5">
           Certifications &amp; Additional Learning
-        </p>
+        </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {CERTIFICATIONS.map((cert) => (
             <a
               key={cert.title}
               href={cert.link}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               data-cursor="CERT"
               className="group rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-pill)] p-5 flex flex-col justify-between gap-4 hover:border-[var(--border-hover)] transition-all duration-300"
             >
               <div className="space-y-2">
-                <span className="font-mono text-[11px] text-[#C46A28] font-semibold">
+                <span className="font-mono text-[11px] text-[var(--accent-text)] font-semibold">
                   {cert.year}
                 </span>
-                <h4 className="text-sm sm:text-base font-bold text-[var(--text-primary)] group-hover:text-[#C46A28] transition-colors">
+                <h4 className="text-sm sm:text-base font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-text)] transition-colors">
                   {cert.title}
                 </h4>
                 <p className="text-xs text-[var(--text-secondary)]">{cert.issuer}</p>
