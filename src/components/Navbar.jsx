@@ -5,7 +5,6 @@ const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Projects', href: '#projects' },
   { label: 'Achievements', href: '#achievements' },
-  { label: 'Resume', href: '#resume' },
 ];
 
 export default function Navbar({ theme, onToggleTheme }) {
@@ -54,19 +53,17 @@ export default function Navbar({ theme, onToggleTheme }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
         <a
           href="#hero"
-          className="group flex items-center gap-2.5 text-sm font-bold tracking-wide text-[var(--text-primary)] whitespace-nowrap shrink-0"
+          aria-label="Back to top"
+          className="group flex items-center shrink-0"
         >
           <img
             src="/favicon.svg"
             alt=""
             aria-hidden="true"
-            width="36"
-            height="36"
-            className="h-9 w-9 rounded-xl object-cover shadow-md group-hover:scale-105 transition-transform duration-300"
+            width="44"
+            height="44"
+            className="h-11 w-11 rounded-xl object-cover shadow-md group-hover:scale-105 transition-transform duration-300"
           />
-          <span className="text-xs sm:text-sm font-bold tracking-wider uppercase">
-            SENSEI_SS
-          </span>
         </a>
 
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6 xl:gap-8">

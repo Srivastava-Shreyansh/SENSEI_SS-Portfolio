@@ -6,7 +6,6 @@ import Hero from './components/Hero';
 import SkillsAndAbout from './components/SkillsAndAbout';
 import ProjectsSection from './components/ProjectsSection';
 import AchievementsSection from './components/AchievementsSection';
-import ResumeSection from './components/ResumeSection';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -51,7 +50,6 @@ export default function App() {
         <SkillsAndAbout />
         <ProjectsSection />
         <AchievementsSection />
-        <ResumeSection />
       </main>
       <Footer />
     </div>

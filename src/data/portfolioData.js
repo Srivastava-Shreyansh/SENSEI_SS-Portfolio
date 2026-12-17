@@ -9,7 +9,6 @@ export const PROFILE = {
   github: 'https://github.com/Srivastava-Shreyansh',
   linkedin: 'https://www.linkedin.com/in/srivastava-shreyansh72',
   resumePdfPath: '/Shreyansh_Srivastava_Resume.pdf',
-  status: 'OPEN FOR INTERNSHIPS 2026',
   summary:
     'B.Tech Computer Science and Engineering (AI & ML) student with hands-on experience developing independent frontend projects and collaborative web applications. Practically familiar with HTML, CSS, JavaScript, React.js, Redux Toolkit and modern styling tools. Experienced in building interactive user interfaces, contributing to team projects and deploying web applications.',
   education: {
@@ -31,8 +30,8 @@ export const PROJECTS = [
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Prisma', 'IndexedDB'],
     liveUrl: 'https://bolkhata-theta.vercel.app/',
     githubUrl: 'https://github.com/Srivastava-Shreyansh/BolKhata-Scalar-WhisperFlow',
-    accent: 'from-amber-500/20 via-orange-500/10 to-transparent',
-    borderAccent: 'group-hover:border-amber-500/40',
+    accent: 'from-emerald-500/25 via-lime-400/15 to-amber-400/15',
+    borderAccent: 'group-hover:border-emerald-400/50',
   },
   {
     id: 'chitrakala',
@@ -44,8 +43,8 @@ export const PROJECTS = [
     stack: ['React.js', 'Redux Toolkit', 'CSS3', 'JavaScript'],
     liveUrl: 'https://chitrakala-two.vercel.app/',
     githubUrl: 'https://github.com/Srivastava-Shreyansh/ChitraKala.com',
-    accent: 'from-orange-500/20 via-amber-500/10 to-transparent',
-    borderAccent: 'group-hover:border-orange-500/40',
+    accent: 'from-amber-500/25 via-orange-500/15 to-rose-500/10',
+    borderAccent: 'group-hover:border-orange-400/50',
   },
   {
     id: 'jjk-gojo',
@@ -57,8 +56,8 @@ export const PROJECTS = [
     stack: ['HTML5', 'CSS3', 'JavaScript', 'Animations'],
     liveUrl: 'https://jjk-satoru-gojo.vercel.app/',
     githubUrl: 'https://github.com/Srivastava-Shreyansh/JJK-Satoru-Gojo',
-    accent: 'from-indigo-500/25 via-blue-500/10 to-transparent',
-    borderAccent: 'group-hover:border-indigo-400/40',
+    accent: 'from-sky-500/25 via-indigo-500/20 to-purple-500/15',
+    borderAccent: 'group-hover:border-indigo-400/50',
   },
   {
     id: 'gta-vi',
@@ -70,8 +69,8 @@ export const PROJECTS = [
     stack: ['React.js', 'Tailwind CSS', 'GSAP', 'UI Engineering'],
     liveUrl: 'https://gta-vi-clone-one.vercel.app/',
     githubUrl: 'https://github.com/Srivastava-Shreyansh/GTA-VI-Frontend-Clone',
-    accent: 'from-rose-500/20 via-amber-500/10 to-transparent',
-    borderAccent: 'group-hover:border-rose-400/40',
+    accent: 'from-fuchsia-500/25 via-rose-500/15 to-amber-400/15',
+    borderAccent: 'group-hover:border-fuchsia-400/50',
   },
   {
     id: 'farmsetu',
@@ -83,8 +82,8 @@ export const PROJECTS = [
     stack: ['React.js', 'JavaScript', 'Tailwind CSS', 'Responsive UI'],
     liveUrl: 'https://farmsetu-five.vercel.app/',
     githubUrl: 'https://github.com/Srivastava-Shreyansh/FarmSetu',
-    accent: 'from-emerald-500/20 via-teal-500/10 to-transparent',
-    borderAccent: 'group-hover:border-emerald-400/40',
+    accent: 'from-teal-500/25 via-emerald-500/15 to-cyan-500/10',
+    borderAccent: 'group-hover:border-teal-400/50',
   },
   {
     id: 'gigantamax',
@@ -97,8 +96,8 @@ export const PROJECTS = [
     liveUrl: 'https://github.com/Srivastava-Shreyansh',
     githubUrl: 'https://github.com/Srivastava-Shreyansh?tab=repositories',
     isRepo: true,
-    accent: 'from-sky-500/20 via-indigo-500/10 to-transparent',
-    borderAccent: 'group-hover:border-sky-400/40',
+    accent: 'from-cyan-500/25 via-sky-500/15 to-blue-600/15',
+    borderAccent: 'group-hover:border-cyan-400/50',
   },
 ];
 
@@ -123,24 +122,24 @@ export const SKILL_GROUPS = [
 
 export const ACHIEVEMENTS = [
   {
-    title: '2nd Runner-Up — SANKALP Ideathon 2026',
-    org: 'NIT Delhi',
-    tag: 'Podium Finish',
-    link: 'https://lnkd.in/p/gx2mFHKT',
-    linkLabel: 'View Post',
-  },
-  {
-    title: 'Grand Finale Shortlisted — India Runs on Voice',
-    org: 'Scaler × Wispr Flow Hackathon (2026)',
+    title: 'Finalist — Kalam Pragati Innovation Programme',
+    org: 'ERA Foundation India (2025)',
     tag: 'Finalist',
-    link: '/certificates/bolkhata-finale-shortlist.jpg',
-    linkLabel: 'View Shortlist',
+    link: 'https://lnkd.in/p/g4jitrUs',
+    linkLabel: 'View Post',
   },
   {
     title: 'Finalist — TechFest 5.0',
     org: 'NPGC',
     tag: 'Finalist',
     link: 'https://lnkd.in/p/gWQ683Z3',
+    linkLabel: 'View Post',
+  },
+  {
+    title: '2nd Runner-Up — SANKALP Ideathon 2026',
+    org: 'NIT Delhi',
+    tag: 'Podium Finish',
+    link: 'https://lnkd.in/p/gx2mFHKT',
     linkLabel: 'View Post',
   },
   {
@@ -151,18 +150,18 @@ export const ACHIEVEMENTS = [
     linkLabel: 'View Shortlist',
   },
   {
-    title: 'Finalist — Kalam Pragati Innovation Programme',
-    org: 'ERA Foundation India (2025)',
+    title: 'Grand Finale Shortlisted — India Runs on Voice',
+    org: 'Scaler × Wispr Flow Hackathon (2026)',
     tag: 'Finalist',
-    link: 'https://lnkd.in/p/g4jitrUs',
-    linkLabel: 'View Post',
+    link: '/certificates/india-runs-on-voice-certificate.pdf',
+    linkLabel: 'View Certificate',
   },
   {
-    title: "Shortlisted — SIH'26 Internal Round",
-    org: 'Smart India Hackathon (2026)',
-    tag: 'Shortlisted',
-    link: 'https://farmsetu-five.vercel.app/',
-    linkLabel: 'View Prototype',
+    title: "Ranked #950 — Orchestrate Dec'26",
+    org: 'HackerRank (Ranked #950 out of 4400+ participants)',
+    tag: 'Achievement',
+    link: 'https://lnkd.in/p/grMJ9pUa',
+    linkLabel: 'View Post',
   },
 ];
 

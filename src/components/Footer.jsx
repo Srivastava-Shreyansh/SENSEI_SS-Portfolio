@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUp, ArrowUpRight, Check, Copy, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowUp, ArrowUpRight, Check, Copy, FileText, Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 export default function Footer() {
@@ -52,9 +52,6 @@ export default function Footer() {
       <div className="relative z-10 max-w-7xl mx-auto">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-14 border-b border-[var(--border-subtle)]">
           <div className="space-y-4 max-w-2xl">
-            <p className="inline-flex items-center font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
-              {PROFILE.status}
-            </p>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[var(--text-primary)] leading-[1.04]">
               Let&apos;s build something{' '}
               <span className="hero-name-gradient">incredible</span> together.
@@ -99,10 +96,20 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-[var(--text-muted)] font-mono">
           <p className="text-center md:text-left">
-            © {new Date().getFullYear()} {PROFILE.fullName} · {PROFILE.location}
+            © {new Date().getFullYear()} {PROFILE.fullName}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
+            <a
+              href={PROFILE.resumePdfPath}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+            >
+              <FileText className="w-4 h-4" />
+              Resume
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
             <a
               href={PROFILE.github}
               target="_blank"

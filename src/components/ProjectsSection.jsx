@@ -73,7 +73,7 @@ export default function ProjectsSection() {
           >
             <div
               aria-hidden="true"
-              className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${project.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
+              className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${project.accent} opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-500`}
             />
 
             <div className="relative z-10 space-y-4">

@@ -33,9 +33,6 @@ export default function SkillsAndAbout() {
               <span className="font-mono text-xs uppercase tracking-wider text-[var(--accent-text)]">
                 Education
               </span>
-              <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-pill)] px-3 py-1 font-mono text-[11px] text-[var(--text-secondary)]">
-                {PROFILE.education.graduation}
-              </span>
             </div>
 
             <div>
