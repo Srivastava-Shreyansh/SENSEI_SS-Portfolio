@@ -4,7 +4,7 @@ export default function SkillsAndAbout() {
   return (
     <section
       id="about"
-      className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
+      className="relative overflow-x-clip py-14 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
     >
       <div
         aria-hidden="true"
@@ -19,7 +19,7 @@ export default function SkillsAndAbout() {
             <p className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
               About &amp; Education
             </p>
-            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--text-primary)]">
+            <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[var(--text-primary)]">
               Engineering UI with Precision &amp; Motion
             </h2>
           </div>

@@ -115,7 +115,7 @@ export default function Navbar({ theme, onToggleTheme }) {
         <nav
           id="mobile-nav"
           aria-label="Mobile navigation"
-          className="lg:hidden mt-3 mx-4 sm:mx-6 rounded-2xl border border-[var(--border-hover)] backdrop-blur-2xl p-5 flex flex-col gap-4 shadow-2xl"
+          className="lg:hidden mt-3 mx-4 sm:mx-6 max-h-[calc(100dvh-5.5rem)] overflow-y-auto rounded-2xl border border-[var(--border-hover)] backdrop-blur-2xl p-5 flex flex-col gap-4 shadow-2xl"
           style={{ backgroundColor: 'var(--menu-bg)' }}
         >
           {NAV_LINKS.map((link) => (

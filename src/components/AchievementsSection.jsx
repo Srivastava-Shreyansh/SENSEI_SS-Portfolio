@@ -11,7 +11,7 @@ export default function AchievementsSection() {
         <p className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
           Recognition &amp; Credentials
         </p>
-        <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[var(--text-primary)]">
+        <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[var(--text-primary)]">
           Hackathons, Ranks &amp; Certifications
         </h2>
       </div>

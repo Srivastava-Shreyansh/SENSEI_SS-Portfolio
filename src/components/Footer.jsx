@@ -67,7 +67,7 @@ export default function Footer() {
               onClick={handleCopyEmail}
               data-cursor="COPY"
               aria-live="polite"
-              className="inline-flex items-center gap-2.5 rounded-full px-5 sm:px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide transition-all duration-300 hover:scale-105"
+              className="inline-flex items-center gap-2 rounded-full px-4 sm:px-6 py-3 sm:py-3.5 text-xs sm:text-sm font-bold tracking-wide transition-all duration-300 hover:scale-105 max-w-full"
               style={{ backgroundColor: 'var(--cta-bg)', color: 'var(--cta-text)' }}
             >
               {copied ? (

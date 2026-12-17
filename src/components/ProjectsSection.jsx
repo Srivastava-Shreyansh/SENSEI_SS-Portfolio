@@ -22,7 +22,7 @@ export default function ProjectsSection() {
           <p className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-text)]">
             Selected Works
           </p>
-          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[var(--text-primary)]">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[var(--text-primary)]">
             Frontend Projects &amp; Builds
           </h2>
         </div>
@@ -41,7 +41,7 @@ export default function ProjectsSection() {
                 type="button"
                 aria-pressed={isActive}
                 onClick={() => setActiveCategory(category)}
-                className={`rounded-full px-4 py-2 font-mono text-xs uppercase tracking-wider transition-all duration-300 ${
+                className={`rounded-full px-3.5 py-1.5 sm:px-4 sm:py-2 font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-all duration-300 ${
                   isActive
                     ? 'font-bold shadow-md'
                     : 'bg-[var(--bg-pill)] text-[var(--text-secondary)] border border-[var(--border-subtle)] hover:text-[var(--text-primary)] hover:border-[var(--border-hover)]'

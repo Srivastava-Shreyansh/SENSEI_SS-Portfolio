@@ -131,7 +131,7 @@ export default function Hero({ ready = true }) {
     <section
       id="hero"
       ref={heroRef}
-      className="relative h-[100svh] min-h-[640px] w-full overflow-hidden flex flex-col justify-between pt-16 sm:pt-20"
+      className="relative h-[100svh] min-h-[560px] max-h-[960px] w-full overflow-hidden flex flex-col justify-between pt-16 sm:pt-20"
       style={{ backgroundColor: 'var(--bg-canvas)' }}
     >
       {/* Dual-tone studio rim lighting */}
@@ -155,32 +155,32 @@ export default function Hero({ ready = true }) {
         {/* Monumental Backdrop Typography (Layer 1) */}
         <div
           ref={backdropParallaxRef}
-          className="pointer-events-none absolute inset-x-0 top-[6%] sm:top-[5%] md:top-[4%] z-10 flex flex-col items-center justify-center px-3 overflow-hidden"
+          className="pointer-events-none absolute inset-x-0 top-[7%] sm:top-[5%] md:top-[4%] z-10 flex flex-col items-center justify-center px-3 overflow-hidden"
         >
           <h1 className="flex flex-col items-center">
             <span
               ref={firstNameRef}
-              className="hero-name-text hero-name-gradient text-[13vw] sm:text-[13.2vw] md:text-[13vw] tracking-[-0.045em] whitespace-nowrap"
+              className="hero-name-text hero-name-gradient text-[clamp(2.25rem,12.8vw,11.5rem)] tracking-[-0.045em] whitespace-nowrap"
             >
               {PROFILE.firstName}
             </span>
             <span
               ref={lastNameRef}
-              className="hero-name-text hero-name-gradient text-[12vw] sm:text-[12.2vw] md:text-[12vw] tracking-[-0.045em] whitespace-nowrap mt-1 sm:mt-2"
+              className="hero-name-text hero-name-gradient text-[clamp(2.05rem,11.8vw,10.5rem)] tracking-[-0.045em] whitespace-nowrap mt-1 sm:mt-2"
             >
               {PROFILE.lastName}
             </span>
           </h1>
         </div>
 
-        {/* Avatar Foreground (Layer 2 — centered & scaled up to waist) */}
+        {/* Avatar Foreground (Layer 2 — centered & responsive across mobile, tablet, and desktop) */}
         <div
           ref={avatarScrollRef}
           className="relative z-20 mx-auto flex items-end justify-center w-full h-full pointer-events-none"
         >
           <div
             ref={avatarParallaxRef}
-            className="relative flex h-full justify-center items-end"
+            className="relative flex h-full w-full justify-center items-end"
           >
             <img
               src="/avatar.png"
@@ -189,7 +189,7 @@ export default function Hero({ ready = true }) {
               height="971"
               decoding="async"
               fetchPriority="high"
-              className="h-[114%] sm:h-[116%] w-auto max-w-none object-contain translate-y-[13%] sm:translate-y-[14%] drop-shadow-[0_24px_45px_rgba(0,0,0,0.45)] select-none"
+              className="h-auto max-h-[82%] w-[92vw] max-w-[390px] sm:h-[112%] sm:max-h-none sm:w-auto sm:max-w-none object-contain object-bottom translate-y-[4%] sm:translate-y-[13%] drop-shadow-[0_24px_45px_rgba(0,0,0,0.45)] select-none"
             />
           </div>
         </div>
